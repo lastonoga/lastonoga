@@ -8,7 +8,7 @@ Principal AI Architect and Staff Software Engineer (TypeScript, Python)
 
 - [AQVEN](https://github.com/lastonoga/AQVEN) ([aqvenstudio.com](https://aqvenstudio.com)): TypeScript LLM workflow runner, local Studio evaluation UI, stdio MCP server, and 6 coding-agent skills built on VoltAgent and Zod. Lifts multi-step workflow quality from ~60% to 98% across 15+ deterministic checks and cuts inference spend ~50% via asynchronous batch DAGs.
 - [OpenChamber Design Studio](https://github.com/lastonoga/openchamber-design-studio): Open, local counterpart to Claude Design where coding agents edit a live running web application inside your own Git repository via Chrome DevTools.
-- [Ballast AI](https://github.com/lastonoga/ballast-ai) ([docs](https://lastonoga.github.io/ballast-ai/)): Typed orchestration, drift detection, grounded references, and reliability patterns for Pydantic AI agents in Python.
+- [Agent Governance Gateway](https://github.com/agent-governance-gateway/monorepo): HTTP governance gateway for AI agent traffic with routing rules, human approval gates, policy enforcement, audit logs, and cost telemetry in TypeScript.
 - Production AI and Data Architecture: Built a 3-family VLM plus LLM-as-a-Judge verification pipeline (lifting precision from 15% to 87% while cutting per-item inference cost 25x) and re-architected a 5 TB multi-year PostgreSQL analytics platform at Acquco for a 35x report speedup.
 
 ### Stack and Contact
